@@ -139,17 +139,17 @@ ETSI EN 303 645 は、欧州電気通信標準化機構 (European Telecommunicat
 | **3.1.6** ブートローダーステージがスタートアップ時に機密情報をさらしていないことを検証します | 2(e), 2(g) | — | — | Partial | — | DP (STO) | 5.4-1 |
 | **3.1.7** ファームウェアが保存時に暗号化されたボリュームに保存されていることを検証します | 2(e) | — | — | Partial | — | DP (STO) | 5.8-1 |
 | **3.1.8** ダイレクトメモリアクセス (Direct Memory Access, DMA) がブート時に不可能であることを検証します | 2(f), 2(k) | — | — | — | — | DS (RSC), DS (EXE) | — |
-| **3.2.1** Verify embedded OS configured per industry best practices and uses secure defaults | 2(b) | — | Partial | — | — | DC (CTL) | — |
-| **3.2.2** Verify only necessary network services are exposed on each interface | 2(j) | — | Partial | — | — | LA (IFC), DS (COM) | 5.6-1 |
-| **3.2.3** Verify device does not use legacy or insecure protocols (Telnet, FTP) | 2(a), 2(j) | — | Partial | — | — | DS (COM), LA (IFC) | 5.5-1, 5.6-4 |
-| **3.2.4** Verify OS kernel and software components are up to date and free of known vulnerabilities | 2(a), 2(c) | Part II | — | — | — | SU (UPD) | 5.3-1 |
-| **3.2.5** Verify persistent filesystem storage volumes are encrypted | 2(e) | — | — | Partial | — | DP (STO) | 5.8-1 |
-| **3.2.6** Verify applications use OS/kernel security features (crypto, key storage, RNG, auth, logging, comms) | 2(e), 2(f), 2(k) | — | — | — | — | DS (EXE), DP (CRY) | — |
-| **3.2.7** Verify ASLR and DEP enabled by the embedded OS | 2(k) | — | — | — | — | DS (EXE), DS (RSC) | — |
-| **3.2.8** Verify hardware-level memory protection is used and privilege levels enforced | 2(f), 2(k) | — | — | — | — | DS (RSC), DS (EXE) | — |
-| **3.2.9** Verify embedded OS provides protection against unauthorized RAM access (e.g. RAM scrambling) | 2(f), 2(k) | — | — | — | — | DS (RSC) | — |
-| **3.2.10** Verify Integrity Measurement Architecture (IMA) or similar integrity subsystem is used | 2(f), 2(k) | — | Partial | — | — | DS (DIN) | 5.7-1 |
-| **3.2.11** Verify third-party applications run in a hardened containerized runtime environment | 2(j), 2(k) | — | — | — | — | DS (EXE), LA (IFC) | 5.6-3 |
+| **3.2.1** 組み込み OS が業界のベストプラクティスに従って構成されており、安全なデフォルトを使用することを検証します | 2(b) | — | Partial | — | — | DC (CTL) | — |
+| **3.2.2** 必要なネットワークサービスのみが各インタフェース上で公開されていることを検証します | 2(j) | — | Partial | — | — | LA (IFC), DS (COM) | 5.6-1 |
+| **3.2.3** デバイスがレガシーまたは安全でないプロトコル (Telnet, FTP) を使用していないことを検証します | 2(a), 2(j) | — | Partial | — | — | DS (COM), LA (IFC) | 5.5-1, 5.6-4 |
+| **3.2.4** OS カーネルとソフトウェアコンポーネントが最新であり、既知の脆弱性がないことを検証します | 2(a), 2(c) | Part II | — | — | — | SU (UPD) | 5.3-1 |
+| **3.2.5** 永続的なファイルシステムストレージボリュームが暗号化されていることを検証します | 2(e) | — | — | Partial | — | DP (STO) | 5.8-1 |
+| **3.2.6** アプリケーションが OS やカーネルのセキュリティ機能 (暗号、鍵ストレージ、乱数生成、認証、ログ記録、通信) を使用することを検証します | 2(e), 2(f), 2(k) | — | — | — | — | DS (EXE), DP (CRY) | — |
+| **3.2.7** ASLR や DEP が組み込み OS で有効化されていることを検証します | 2(k) | — | — | — | — | DS (EXE), DS (RSC) | — |
+| **3.2.8** ハードウェアレベルのメモリ保護が使用され、特権レベルが適用されていることを検証します | 2(f), 2(k) | — | — | — | — | DS (RSC), DS (EXE) | — |
+| **3.2.9** 組み込み OS が RAM への不正アクセス (RAM スクランブリングなど) に対する保護を提供していることを検証します | 2(f), 2(k) | — | — | — | — | DS (RSC) | — |
+| **3.2.10** 完全性測定アーキテクチャ (Integrity Measurement Architecture, IMA) または同様の完全性サブシステムが使用されていることを検証します | 2(f), 2(k) | — | Partial | — | — | DS (DIN) | 5.7-1 |
+| **3.2.11** サードパーティアプリケーションが、堅牢化され、コンテナ化されたランタイム環境内で実行していることを検証します | 2(j), 2(k) | — | — | — | — | DS (EXE), LA (IFC) | 5.6-3 |
 | **3.3.1** Verify processes are isolated using Linux kernel namespaces | 2(j), 2(k) | — | — | — | — | DS (EXE), DS (RSC) | — |
 | **3.3.2** Verify critical processes limit resources using cgroups | 2(h) | — | Partial | — | — | DS (RSC), DS (OPS) | 5.9-1 |
 | **3.3.4** Verify Linux kernel capabilities configured with minimal set for elevated access | 2(j), 2(k) | — | — | — | — | DS (EXE), LA (ROL) | 5.6-3 |
