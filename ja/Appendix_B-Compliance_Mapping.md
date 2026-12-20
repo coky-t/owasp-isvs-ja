@@ -150,11 +150,11 @@ ETSI EN 303 645 は、欧州電気通信標準化機構 (European Telecommunicat
 | **3.2.9** 組み込み OS が RAM への不正アクセス (RAM スクランブリングなど) に対する保護を提供していることを検証します | 2(f), 2(k) | — | — | — | — | DS (RSC) | — |
 | **3.2.10** 完全性測定アーキテクチャ (Integrity Measurement Architecture, IMA) または同様の完全性サブシステムが使用されていることを検証します | 2(f), 2(k) | — | Partial | — | — | DS (DIN) | 5.7-1 |
 | **3.2.11** サードパーティアプリケーションが、堅牢化され、コンテナ化されたランタイム環境内で実行していることを検証します | 2(j), 2(k) | — | — | — | — | DS (EXE), LA (IFC) | 5.6-3 |
-| **3.3.1** Verify processes are isolated using Linux kernel namespaces | 2(j), 2(k) | — | — | — | — | DS (EXE), DS (RSC) | — |
-| **3.3.2** Verify critical processes limit resources using cgroups | 2(h) | — | Partial | — | — | DS (RSC), DS (OPS) | 5.9-1 |
-| **3.3.4** Verify Linux kernel capabilities configured with minimal set for elevated access | 2(j), 2(k) | — | — | — | — | DS (EXE), LA (ROL) | 5.6-3 |
-| **3.3.5** Verify seccomp BPF with filters is used and configured to allow only necessary syscalls | 2(j), 2(k) | — | — | — | — | DS (EXE) | 5.6-3 |
-| **3.3.6** Verify use of kernel security modules (SELinux, AppArmor, GRSEC, or equivalent) | 2(j), 2(k) | — | — | — | — | DS (EXE), LA (AUZ) | 5.6-3 |
+| **3.3.1** プロセスが Linux カーネル名前空間を使用して分離されていることを検証します | 2(j), 2(k) | — | — | — | — | DS (EXE), DS (RSC) | — |
+| **3.3.2** 重要なプロセスが cgroups を使用してリソースを制限していることを検証します | 2(h) | — | Partial | — | — | DS (RSC), DS (OPS) | 5.9-1 |
+| **3.3.4** Linux カーネル機能が昇格されたアクセスに対して最小限のセットで構成されていることを検証します | 2(j), 2(k) | — | — | — | — | DS (EXE), LA (ROL) | 5.6-3 |
+| **3.3.5** フィルタ付き  seccomp BPF が使用され、必要なシステムコールのみ許可するように構成されていることを検証します | 2(j), 2(k) | — | — | — | — | DS (EXE) | 5.6-3 |
+| **3.3.6** カーネルセキュリティモジュール (SELinux, AppArmor, GRSEC または同等のもの) の使用を検証します | 2(j), 2(k) | — | — | — | — | DS (EXE), LA (AUZ) | 5.6-3 |
 | **3.4.1** Verify packages and user space apps support OTA updates decoupled from firmware | 2(c) | — | — | — | — | SU (UPD), SU (APP) | 5.3-2 |
 | **3.4.2** Verify devices can be updated automatically on a pre-defined schedule | 2(c) | — | — | — | — | SU (APP) | 5.3-3 |
 | **3.4.3** Verify updates are cryptographically signed by a trusted source and verified before execution | 2(c), 2(f) | — | Partial | — | — | SU (UPD), DP (CRY) | 5.3-4, 5.7-1 |
